@@ -25,7 +25,7 @@ def extract_extension_name(s: str) -> str:
 
 
 def extract_extension_name_from_response(req: Response) -> str:
-    content_type = req.headers['content-type'].lower()
+    content_type = (req.headers['content-type'] or '').lower()
 
     if content_type.endswith('octet-stream'):
         mime = magic.from_buffer(req.content, mime=True).split('/')
@@ -104,7 +104,7 @@ def main() -> None:
         return
 
     file_id = int(sys.argv[1])
-    urls = []
+    urls: list[str] = []
     thread_keep = [True,]
     thread_obj = Thread(target=download_thread, args=(thread_keep, file_id, urls), daemon=True)
 
