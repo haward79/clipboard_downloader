@@ -8,3 +8,8 @@ dependencies = [
     "pyperclip>=1.11.0",
     "python-magic>=0.4.27",
 ]
+
+[dependency-groups]
+dev = [
+    "pyright[nodejs]>=1.1.411",
+]
