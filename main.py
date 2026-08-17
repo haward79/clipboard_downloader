@@ -1,8 +1,4 @@
 
-# If package pyperclip doesn't work properly,
-# try to install xsel by: `apt install xsel`
-
-
 import sys
 import io
 import curl_cffi
