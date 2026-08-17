@@ -12,7 +12,6 @@ import pyperclip
 from PIL import Image
 from curl_cffi import Response
 from pathlib import Path
-from typing import Union
 from threading import Thread
 from time import sleep
 
