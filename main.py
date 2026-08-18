@@ -47,7 +47,7 @@ def determine_extension_name(url: str, req: Response) -> str:
 
 
 def download(url: str, filename_raw: str | int) -> Path | None:
-    req = curl_cffi.get(url, impersonate='chrome', headers={'Referer': url})
+    req = curl_cffi.get(url, impersonate='chrome', headers={'Referer': url}, timeout=600)
 
     if req.status_code != 200:
         print(f'Download failed: got HTTP status code {req.status_code}.')
