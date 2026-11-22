@@ -122,7 +122,8 @@ def main() -> None:
                     clipboard_data.find('.lurl.cc/') != -1 or
                     clipboard_data.find('linodeobjects.com') != -1 or
                     clipboard_data.startswith('https://megapx-assets.dcard.tw/') or
-                    clipboard_data.startswith('https://i.imgur.com/')
+                    clipboard_data.startswith('https://i.imgur.com/') or
+                    clipboard_data.startswith('https://api.drrop.cc/')
                 )
             ):
                 urls.append(clipboard_data)
