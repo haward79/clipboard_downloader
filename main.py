@@ -121,6 +121,7 @@ def main() -> None:
                     clipboard_data.find('.myppt.cc/') != -1 or
                     clipboard_data.find('.lurl.cc/') != -1 or
                     clipboard_data.find('linodeobjects.com') != -1 or
+                    clipboard_data.find('twgocdn.cc/') != -1 or
                     clipboard_data.startswith('https://megapx-assets.dcard.tw/') or
                     clipboard_data.startswith('https://i.imgur.com/') or
                     clipboard_data.startswith('https://api.drrop.cc/')
